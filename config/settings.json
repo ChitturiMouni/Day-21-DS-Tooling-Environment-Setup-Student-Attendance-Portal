@@ -1,0 +1,8 @@
+{
+  "record_count": 45000,
+  "random_seed": 21,
+  "attendance_threshold": 75.0,
+  "input_path": "data/attendance.csv",
+  "output_dir": "outputs",
+  "test_size": 0.25
+}
